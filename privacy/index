@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy – Expense Tracker</title>
+<style>
+:root{color-scheme:light}*{box-sizing:border-box}body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#f8f6f0;color:#29303a;margin:0;padding:26px 18px;line-height:1.6}main{max-width:780px;margin:0 auto}.card{background:#fff;border:1px solid #e6e2d6;border-radius:18px;padding:22px;margin:0 0 14px}h1{font-size:28px;line-height:1.2;margin:0 0 8px}h2{font-size:19px;margin:22px 0 6px}p,li{color:#46515d}small,.muted{color:#687482}.links a{color:#795914;margin-right:18px}a{color:#795914}ul{padding-left:22px}
+</style></head><body><main>
+<section class="card"><h1>Privacy Policy</h1><p><b>Expense Tracker</b></p><p class="muted">Effective date: 16 December 2026 · Last updated: 16 December 2026</p>
+<p>This policy explains how Expense Tracker handles information when you use the Android application, its account features, statement-import tools and shared-expense groups.</p>
+<p><b>Developer:</b> ExpenseTracker<br><b>Privacy contact:</b> expensetracker1123@gmail.com</p></section>
+<section class="card"><h2>1. Information we handle</h2>
+<ul>
+<li><b>Account information:</b> email address and, where supplied, your profile name. Google sign-in may provide the email address and basic profile details permitted by your Google account.</li>
+<li><b>Personal expense information:</b> amounts, dates, descriptions, categories, payment-mode labels, billing-cycle settings, investment entries and records you create or import.</li>
+<li><b>Statement files:</b> CSV, Excel and PDF statements that you choose from your device are processed on the device to extract transaction rows for your review. The app does not upload the original statement file as part of this import flow. Imported entries are saved as expense records when you confirm them.</li>
+<li><b>Shared-group information:</b> group names, descriptions and optional group images; member display names and account associations; expenses, shares, balances, settlements, notes and group activity.</li>
+<li><b>Device and app information:</b> Firebase Cloud Messaging registration token when notifications are enabled, app version information used for update checks, and technical information needed to operate authentication, synchronisation and notifications.</li>
+</ul></section>
+<section class="card"><h2>2. Where information is stored</h2>
+<p>Expense data can be stored locally in the app's WebView storage on your device. If you sign in, the app synchronises personal expense data and shared-group data with Supabase, which provides authentication, database and real-time synchronisation services. Firebase Cloud Messaging is used to deliver shared-group notifications when you enable notifications.</p>
+<p>The app uses encrypted HTTPS connections for network communication. The app contains a Supabase publishable client key; access to account and group records is controlled by Supabase authentication and database access policies. Never share your sign-in OTP or device access with another person.</p></section>
+<section class="card"><h2>3. How information is used</h2>
+<ul><li>To save and display your personal expenses, reports, charts and card-bill summaries.</li><li>To calculate shared expenses, member shares, balances and recorded settlements.</li><li>To synchronise your data across devices and keep shared groups up to date.</li><li>To authenticate your account, provide support and protect the service.</li><li>To send shared-group activity notifications if you enable them.</li><li>To check whether an app update is available.</li></ul>
+<p>Recording a settlement in the app records an entry in the group's ledger. It does not transfer money, access a bank account or verify that a payment has occurred.</p></section>
+<section class="card"><h2>4. When information is shared</h2>
+<p>Your personal expense records are associated with your account and are not made public. Shared-group data is visible to people who are members of that group, because this is necessary for the shared-expense feature. Group members may see group expenses, shares, balances, settlements, notes and member display names.</p>
+<p>We use service providers to operate the app: Supabase for authentication, database hosting and real-time services; and Firebase Cloud Messaging for push notifications. These providers process information to provide their services. We do not sell personal or financial information, and the app does not provide payment processing or financial-account aggregation.</p></section>
+<section class="card"><h2>5. Permissions and optional features</h2>
+<p>The app may request notification permission to show shared-group activity alerts. You can turn off notifications in the app or Android settings. You choose whether to select a statement file or group image. Statement files are processed on-device; selected group images may be stored with shared-group data so group members can view them.</p></section>
+<section class="card"><h2>6. Retention and deletion</h2>
+<p>You can request permanent account deletion from Settings → Account → Delete account, or from the <a href="../delete-account/">external account deletion webpage</a>. The request deletes the authentication account and associated personal cloud data. When deletion is initiated inside the app, account-scoped local app data is also removed. An external webpage cannot remotely erase an offline-only copy stored on a device; if the app is still installed, use its in-app deletion option or clear the app storage/uninstall it after the cloud deletion.</p>
+<p>Shared groups that still have other members may be retained so those members do not lose their group history. The deleted account's member identity is anonymised in retained group records (for example, displayed as “Former member”); historical amounts, shares and group-entered descriptions or notes may remain because they form part of the group's shared ledger. Groups with no remaining members may be deleted. A minimal, non-reversible deletion marker may be retained to prevent an anonymised identity from being restored into shared records.</p>
+<p>Information may remain temporarily in service-provider backups according to the provider's backup lifecycle. We do not use a deleted account to continue providing the service.</p></section>
+<section class="card"><h2>7. Children</h2><p>Expense Tracker is a general-purpose personal finance utility and is not designed specifically for children. Do not use the app if you are not legally permitted to create an account or provide the information required by the service.</p></section>
+<section class="card"><h2>8. Changes to this policy</h2><p>We may update this policy when app functionality or data practices change. The latest version will be published at this URL with an updated effective date.</p></section>
+<section class="card"><h2>9. Contact</h2><p>For privacy questions or help with a data request, contact: <b>expensetracker1123@gmail.com</b>.</p><p class="links"><a href="../delete-account/">Request account deletion</a><a href="../">Expense Tracker home</a></p></section>
+</main></body></html>
